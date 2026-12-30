@@ -1,0 +1,13 @@
+interface:
+  display_name: "Fusion CAD Master"
+  short_description: "Expert parametric CAD through Fusion MCP"
+  default_prompt: "Use $fusion-cad-master to inspect or build this Fusion model with manufacturing-aware, verified CAD practices."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "fusion_mcp"
+      description: "Local Autodesk Fusion MCP server"
+      transport: "streamable_http"
+      url: "http://127.0.0.1:27182/mcp"
+policy:
+  allow_implicit_invocation: true

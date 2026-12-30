@@ -1,0 +1,16 @@
+[mcp_servers.fusion_mcp]
+url = "http://127.0.0.1:27182/mcp"
+
+# mdlockyer/fusion-electronics 4c099ff27048d193ea1401834c3284d2d39163ac
+[mcp_servers.fusion_el]
+command = "node"
+args = ["fusion-electronics-server.mjs"]
+cwd = "C:/Users/user/Documents/ChatGPT/3D Model SERA/.codex/fusion-electronics"
+tool_timeout_sec = 120
+
+[mcp_servers.fusion_el.env]
+PORT = "27182"
+
+# groundplane-studio/fusion-electronics-mcp 7de978b76b4084ebe7f29212ab1f93f7a242fba5
+[mcp_servers.fusion_groundplane]
+command = "C:/Users/user/AppData/Local/GroundPlaneStudio/fusion-electronics-mcp/venv/Scripts/fusion-electronics-mcp.exe"
